@@ -1,200 +1,43 @@
-<h1 align="center">Aayushi Pandey</h1>
-<h3 align="center">Full-Stack Developer | AI Engineer</h3>
-<p align="center">
-  <i>Turning ideas into intelligent applications and scalable products.</i>
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/aayushi-pandey-b799a522a">LinkedIn</a> &nbsp; · &nbsp;
-  <a href="https://dreamy-sfogliatella-1e1658.netlify.app">Portfolio</a> &nbsp; · &nbsp;
-  <a href="mailto:work.aayushi9@gmail.com">Email</a>
-</p>
+# Aayushi Pandey
 
-⸻
+**Full-Stack Developer — React / Next.js · FastAPI · PostgreSQL · LLM & RAG Systems**
 
-👩🏻‍💻 01. About Me
+B.Tech Computer Science, Manipal University Jaipur (graduating May 2027). **Available to start immediately, full-time** — seeking contract, internship-to-full-time, and early-career full-stack / AI engineering roles, Jaipur or remote.
 
-I’m a Computer Science undergraduate at Manipal University Jaipur with a strong interest in full-stack engineering and artificial intelligence.
+[LinkedIn](https://www.linkedin.com/in/aayushi-pandey-b799a522a) · [Email](mailto:work.aayushi9@gmail.com)
 
-I enjoy working across the development stack — from building intuitive frontend experiences and engineering backend systems to integrating AI capabilities and deploying applications to the cloud.
+## What I do
 
-Currently, I’m working as a Contract Software Engineer at Katbotz, building an internal HR operations platform and contributing to its architecture, APIs, authentication, database systems, and cloud infrastructure.
+I build and ship web and AI applications end to end: React/Next.js and TypeScript on the frontend, FastAPI and Node.js APIs over PostgreSQL on the backend, deployed to Google Cloud with Docker and CI/CD. I also build LLM/RAG systems with LangChain, OpenAI and Gemini.
 
-I like being involved in the entire product development process: understanding the problem, figuring out the right approach, building the solution, and making sure it works in the real world.
+## Experience
 
-Areas I work on:
+**Katbotz — Contract Software Engineer (promoted from Intern), Remote** · Jun 2026 – Present
+- Built an internal HR operations platform end to end: Next.js/React/TypeScript frontend, FastAPI + SQLAlchemy backend, 37-table PostgreSQL schema with versioned migrations, modelled on a 62-person organisation.
+- Designed the API (attendance, leave, tasks, performance, documents) with role-based access control and JWT auth via domain-restricted Google OAuth; validated by a 27-check end-to-end integration suite.
+- Shipped token-based onboarding and document verification, cutting new-hire document processing from about 4 days to same-day.
+- Deployed to Google Cloud (Cloud Run + Cloud SQL via Auth Proxy, Cloud Build), scale-to-zero, holding cloud cost to about $20/month.
 
-* Full-stack web development and backend engineering.
-* AI applications, LLMs, and Retrieval-Augmented Generation.
-* Database design, API development, and system architecture.
-* Cloud deployment, automation, and application security.
+**IIT Guwahati — Full-Stack Web Development Intern, Remote** · May – Jun 2025
+- Resolved 17 defects across the institute's official web pages using React, Node.js and Express.js, improving reliability and UI consistency.
 
-⸻
+## Selected projects
 
-🛠️ 02. Technical Skills
+- **[RAG Video Analyzer](https://github.com/allaboutaayushi/Rag-Video-Chatbot)** — Ask natural-language questions over YouTube transcripts and get timestamp-level references to the relevant segment. Semantic chunking and vector-embedding pipelines index a roughly 60-minute video in under 30 seconds. *Python · LangChain · OpenAI · Gemini · FAISS · ChromaDB*
+- **[Quick-Commerce Intelligence System](https://github.com/allaboutaayushi/Quick_Commerce_Intelligence_System)** — Normalises Blinkit, Zepto and Instamart listings into one canonical product model, with deterministic, explainable entity matching so every match traces back to the rules that produced it. *Python · SQLite · React · Express.js*
 
-Languages
+## Technical skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts" />
-</p>
+- **Languages & frontend:** Python, TypeScript, JavaScript, SQL · React, Next.js, Tailwind CSS
+- **Backend:** FastAPI, Node.js, Express.js, SQLAlchemy, REST APIs, JWT/OAuth, role-based access control, integration & end-to-end testing
+- **AI / LLM:** RAG, LangChain, OpenAI API, Gemini API, vector embeddings, semantic search, FAISS, ChromaDB
+- **Data & cloud:** PostgreSQL, SQLite, Google Cloud (Cloud Run, Cloud SQL, Cloud Build, IAM), Docker, CI/CD, Git/GitHub
 
-Frontend Development
+## Education & certification
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind" />
-</p>
+- **Manipal University Jaipur** — B.Tech in Computer Science, CGPA 8.3/10, expected May 2027
+- **Google Cloud — AI Agents: From Foundations to Enterprise Scale**, Professional Certificate (12-course programme), Coursera, 2026
 
-Backend Development
+## Leadership
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express" />
-</p>
-
-Databases & Data Systems
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite" />
-</p>
-
-SQLAlchemy · FAISS · ChromaDB
-
-Artificial Intelligence & Machine Learning
-
-LangChain · RAG · LLMs · Prompt Engineering · OpenAI API · Gemini API · Vector Embeddings · Semantic Search · scikit-learn
-
-Cloud & DevOps
-
-<p>
-  <img src="https://skillicons.dev/icons?i=gcp,docker,git,github" />
-</p>
-
-Google Cloud Run · Cloud SQL · Cloud Build · IAM · CI/CD
-
-⸻
-
-💼 03. Professional Experience
-
-Katbotz
-Contract Software Engineer | June 2026 – Present
-
-* Built an internal HR operations platform using Next.js, React, TypeScript, FastAPI, SQLAlchemy, and PostgreSQL.
-* Designed backend APIs, authentication systems, and role-based access control.
-* Developed onboarding and document-verification workflows.
-* Worked on attendance, leave, tasks, performance, and employee management modules.
-* Deployed the application using Google Cloud Run, Cloud SQL, and Cloud Build.
-
-IIT Guwahati
-Full-Stack Web Development Intern | May 2025 – June 2025
-
-* Worked on the organization’s official web pages using React.js, Node.js, and Express.js.
-* Fixed 17 bugs and resolved application defects.
-* Improved UI consistency and application reliability.
-
-⸻
-
-🚀 04. Selected Projects
-
-01. RAG Video Analyzer
-
-Python · LangChain · OpenAI · Gemini · FAISS · ChromaDB
-
-An AI-powered application that allows users to ask natural-language questions about YouTube videos and retrieve relevant information with timestamp-level references.
-
-* Developed a complete Retrieval-Augmented Generation pipeline.
-* Implemented semantic chunking and vector embedding workflows.
-* Indexed approximately 60 minutes of video content in under 30 seconds.
-
-02. Quick-Commerce Intelligence System
-
-Python · React.js · Express.js · SQLite
-
-A product intelligence platform that consolidates listings from Blinkit, Zepto, and Instamart into a unified product model.
-
-* Developed product normalization and data-processing pipelines.
-* Engineered an explainable entity-matching algorithm.
-* Matched 48 platform listings into 21 canonical products on the sample dataset.
-
-03. AI Document Assistant
-
-LangChain · FastAPI · ChromaDB · OpenAI
-
-A document intelligence application that answers questions from unstructured documents using source-grounded retrieval.
-
-* Built a RAG-based document processing pipeline.
-* Integrated semantic search and vector storage.
-* Supported question answering over documents of approximately 100 pages.
-
-⸻
-
-🎓 05. Education
-
-Manipal University Jaipur
-
-Bachelor of Technology (B.Tech)
-Computer Science & Engineering
-Jaipur, India | Expected May 2027
-
-
-City Montessori School
-
-Lucknow, India
-
-* Class XII (ISC): 92% | 2023
-* Class X (ICSE): 93% | 2021
-
-⸻
-
-📜 06. Certifications
-
-Google Cloud
-
-AI Agents: From Foundations to Enterprise Scale
-Professional Certificate · 12-course program · 2026
-
-AI in Finance & Accountancy
-
-Certificate of Completion
-FreeAcademy.ai · 2026
-
-⸻
-
-🏆 07. Achievements & Leadership
-
-* ICAT: All India Rank 325 in the Internship Common Aptitude Test.
-* Data Analytics – Forage: Analyzed 7,000+ data points using SQL and Python.
-* Citylights – Event Curator & Organizer: Managed events for 1,700+ attendees, secured 5+ brand sponsorships, and generated ₹5L+ in revenue.
-
-⸻
-
-🔭 08. Currently Exploring
-
-* Generative AI and Agentic AI applications.
-* Advanced RAG architectures and LLM engineering.
-* System design and scalable backend architectures.
-* Cloud infrastructure and DevOps.
-* Product-focused software engineering.
-
-⸻
-
-🤝 09. Let’s Connect
-
-I’m always interested in meeting people who enjoy building things, exchanging ideas, and exploring new technologies.
-
-Whether it’s an interesting project, a technical discussion, or a potential collaboration, feel free to reach out.
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/aayushi-pandey-b799a522a">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://dreamy-sfogliatella-1e1658.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-181717?style=flat-square&logo=googlechrome&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:work.aayushi9@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
-  </a>
-</p>
-<p align="center">
-  <i>Build with purpose. Keep experimenting.</i>
-</p>
+**Event Curator & Organizer, Citylights (Jaipur)** · Aug 2024 – May 2026 — ran events for 1,700+ attendees at 90%+ ticket-to-attendance conversion; secured 5+ brand sponsorships, including Red Bull, generating ₹5 lakh+ in revenue.
