@@ -2,7 +2,7 @@
 
 **Full-Stack Developer — React / Next.js · FastAPI · PostgreSQL · LLM & RAG Systems**
 
-B.Tech Computer Science, Manipal University Jaipur (graduating May 2027). **Available to start immediately, full-time** — seeking contract, internship-to-full-time, and early-career full-stack / AI engineering roles, Jaipur or remote.
+B.Tech Computer Science, Manipal University Jaipur (graduating May 2027). **Available to start immediately, full-time** — seeking contract, internship-to-full-time, and early-career full-stack / AI engineering roles, anywhere in India or remote.
 
 [LinkedIn](https://www.linkedin.com/in/aayushi-pandey-b799a522a) · [Email](mailto:work.aayushi9@gmail.com)
 
