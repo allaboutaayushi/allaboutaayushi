@@ -8,36 +8,32 @@ B.Tech Computer Science, Manipal University Jaipur (graduating May 2027). **Avai
 
 ## What I do
 
-I build and ship web and AI applications end to end: React/Next.js and TypeScript on the frontend, FastAPI and Node.js APIs over PostgreSQL on the backend, deployed to Google Cloud with Docker and CI/CD. I also build LLM/RAG systems with LangChain, OpenAI and Gemini.
+I build and ship web and AI applications end to end: React/Next.js and TypeScript on the frontend, FastAPI and Node.js APIs over PostgreSQL on the backend, deployed to Google Cloud with Docker. I also build LLM/RAG systems with LangChain, OpenAI and Gemini.
 
 ## Experience
 
 **Katbotz — Contract Software Engineer (promoted from Intern), Remote** · Jun 2026 – Present
-- Built an internal HR operations platform end to end: Next.js/React/TypeScript frontend, FastAPI + SQLAlchemy backend, 37-table PostgreSQL schema with versioned migrations, modelled on a 62-person organisation.
-- Designed the API (attendance, leave, tasks, performance, documents) with role-based access control and JWT auth via domain-restricted Google OAuth; validated by a 27-check end-to-end integration suite.
-- Shipped token-based onboarding and document verification, cutting new-hire document processing from about 4 days to same-day.
-- Deployed to Google Cloud (Cloud Run + Cloud SQL via Auth Proxy, Cloud Build), scale-to-zero, holding cloud cost to about $20/month.
+- Built Workforce, an employee-lifecycle HR platform and single source of truth designed to be retailed as a product (comparable to Zoho People + Zoho Projects), used internally by about 60 people. Sole developer for an extended period, later working in a team of three.
+- Built onboarding with candidate document upload and HR review, replacing spreadsheet-based manual checks and cutting document processing from about 4 days to same-day; also covered project assignment, HR / team-lead mapping, leave, attendance, Google Calendar meeting schedules, and a hierarchical org chart.
+- Worked across the frontend and backend (React.js, Next.js, TypeScript, Tailwind CSS, Python, FastAPI, Node.js, REST APIs, OAuth), with PostgreSQL on the data side; deployed on Google Cloud with Docker.
+- Contributed to a Timesheets app for tracking hours invested by employees each day (vendor portal).
 
 **IIT Guwahati — Full-Stack Web Development Intern, Remote** · May – Jun 2025
-- Resolved 17 defects across the institute's official web pages using React, Node.js and Express.js, improving reliability and UI consistency.
+- Fixed 17 bugs across the institute's official web pages using React, Node.js, and Express.js.
 
 ## Selected projects
 
-- **[RAG Video Analyzer](https://github.com/allaboutaayushi/Rag-Video-Chatbot)** — Ask natural-language questions over YouTube transcripts and get timestamp-level references to the relevant segment. Semantic chunking and vector-embedding pipelines index a roughly 60-minute video in under 30 seconds. *Python · LangChain · OpenAI · Gemini · FAISS · ChromaDB*
-- **[Quick-Commerce Intelligence System](https://github.com/allaboutaayushi/Quick_Commerce_Intelligence_System)** — Normalises Blinkit, Zepto and Instamart listings into one canonical product model, with deterministic, explainable entity matching so every match traces back to the rules that produced it. *Python · SQLite · React · Express.js*
+- **[RAG Video Analyzer](https://github.com/allaboutaayushi/Rag-Video-Chatbot)** — Answers natural-language questions over YouTube transcripts with timestamp-level references to the relevant segment. Semantic chunking and vector-embedding pipelines (FAISS, ChromaDB) index a roughly 60-minute video in under 30 seconds. *Python · LangChain · OpenAI · Gemini · FAISS · ChromaDB*
+- **[Quick-Commerce Intelligence System](https://github.com/allaboutaayushi/Quick_Commerce_Intelligence_System)** — Product-intelligence platform normalising Blinkit, Zepto, and Instamart listings into one canonical product model, with deterministic, explainable entity matching so every match traces back to the rules that produced it. *Python · React*
 
 ## Technical skills
 
-- **Languages & frontend:** Python, TypeScript, JavaScript, SQL · React, Next.js, Tailwind CSS
-- **Backend:** FastAPI, Node.js, Express.js, SQLAlchemy, REST APIs, JWT/OAuth, role-based access control, integration & end-to-end testing
-- **AI / LLM:** RAG, LangChain, OpenAI API, Gemini API, vector embeddings, semantic search, FAISS, ChromaDB
-- **Data & cloud:** PostgreSQL, SQLite, Google Cloud (Cloud Run, Cloud SQL, Cloud Build, IAM), Docker, CI/CD, Git/GitHub
+- **Frontend:** React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Streamlit
+- **Backend & data:** Python, FastAPI, Node.js, Express.js, REST APIs, OAuth, role-based access control, Google Calendar API · PostgreSQL, SQLite, SQL
+- **AI / LLM:** RAG, LangChain, OpenAI API, Gemini API, vector embeddings, semantic search, FAISS, ChromaDB, prompt engineering
+- **Cloud & tools:** Google Cloud (Cloud Run, Cloud SQL, Cloud Build), Docker, Git/GitHub, Vercel
 
 ## Education & certification
 
 - **Manipal University Jaipur** — B.Tech in Computer Science, CGPA 8.3/10, expected May 2027
 - **Google Cloud — AI Agents: From Foundations to Enterprise Scale**, Professional Certificate (12-course programme), Coursera, 2026
-
-## Leadership
-
-**Event Curator & Organizer, Citylights (Jaipur)** · Aug 2024 – May 2026 — ran events for 1,700+ attendees at 90%+ ticket-to-attendance conversion; secured 5+ brand sponsorships, including Red Bull, generating ₹5 lakh+ in revenue.
