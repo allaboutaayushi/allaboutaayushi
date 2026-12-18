@@ -8,7 +8,7 @@ B.Tech Computer Science, Manipal University Jaipur (graduating May 2027). **Avai
 
 ## What I do
 
-I build and ship web and AI applications end to end: React/Next.js and TypeScript on the frontend, FastAPI and Node.js APIs over PostgreSQL on the backend, deployed to Google Cloud with Docker. I also build LLM/RAG systems with LangChain, OpenAI and Gemini.
+I build and ship web and AI applications end to end: React/Next.js and TypeScript on the frontend, FastAPI and Node.js APIs over PostgreSQL on the backend, deployed to Google Cloud with Docker. I also build LLM/RAG systems with LangChain and OpenAI.
 
 ## Experience
 
@@ -23,14 +23,14 @@ I build and ship web and AI applications end to end: React/Next.js and TypeScrip
 
 ## Selected projects
 
-- **[RAG Video Analyzer](https://github.com/allaboutaayushi/Rag-Video-Chatbot)** — Answers natural-language questions over YouTube transcripts with timestamp-level references to the relevant segment. Semantic chunking and vector-embedding pipelines (FAISS, ChromaDB) index a roughly 60-minute video in under 30 seconds. *Python · LangChain · OpenAI · Gemini · FAISS · ChromaDB*
+- **[AI Document Assistant (RAG)](https://github.com/allaboutaayushi/rag-doc-assistant)** — FastAPI service that turns uploaded documents (PDF, Markdown, text) into a queryable knowledge base: documents are chunked, embedded with OpenAI embeddings and stored in ChromaDB, then questions are answered from retrieved context only, with citations to the source document and page. *Python · FastAPI · LangChain · OpenAI · ChromaDB*
 - **[Quick-Commerce Intelligence System](https://github.com/allaboutaayushi/Quick_Commerce_Intelligence_System)** — Product-intelligence platform normalising Blinkit, Zepto, and Instamart listings into one canonical product model, with deterministic, explainable entity matching so every match traces back to the rules that produced it. *Python · React*
 
 ## Technical skills
 
 - **Frontend:** React.js, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Streamlit
 - **Backend & data:** Python, FastAPI, Node.js, Express.js, REST APIs, OAuth, role-based access control, Google Calendar API · PostgreSQL, SQLite, SQL
-- **AI / LLM:** RAG, LangChain, OpenAI API, Gemini API, vector embeddings, semantic search, FAISS, ChromaDB, prompt engineering
+- **AI / LLM:** RAG, LangChain, OpenAI API, vector embeddings, semantic search, ChromaDB, prompt engineering
 - **Cloud & tools:** Google Cloud (Cloud Run, Cloud SQL, Cloud Build), Docker, Git/GitHub, Vercel
 
 ## Education & certification
